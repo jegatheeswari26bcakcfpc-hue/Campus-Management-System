@@ -103,4 +103,3 @@ The CampusConnect application aims to provide students with a convenient and org
 
 ---
 
-*Designed as part of the UI/UX Mini Project – Campus Management System.*
